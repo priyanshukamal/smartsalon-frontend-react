@@ -1,0 +1,135 @@
+.booking-page { padding: 40px 0 64px; }
+
+.booking-page__container { max-width: 900px; }
+
+.booking-page__back { margin-bottom: 28px; }
+
+.booking-page__layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 32px;
+  align-items: start;
+}
+
+.booking-page__title {
+  font-size: 1.8rem;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.booking-page__salon-name { margin-bottom: 24px; }
+
+/* Services grid */
+.booking-page__services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.booking-page__service-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  background: var(--subtle);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.18s;
+}
+
+.booking-page__service-btn:hover { border-color: var(--rose-mid); }
+
+.booking-page__service-btn.active {
+  background: var(--rose-light);
+  border-color: var(--rose);
+}
+
+.booking-page__service-icon { font-size: 20px; margin-bottom: 4px; }
+
+.booking-page__service-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.booking-page__service-price {
+  font-size: 12px;
+  color: var(--rose);
+  font-weight: 600;
+}
+
+.booking-page__service-dur { font-size: 11px; color: var(--muted); }
+
+/* Date + time row */
+.booking-page__datetime {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Summary sidebar */
+.booking-page__summary-title {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.booking-page__summary-salon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.booking-page__summary-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.booking-page__summary-salon-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.booking-page__summary-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+
+.booking-page__summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.booking-page__wait-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--green-light);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .booking-page__layout { grid-template-columns: 1fr; }
+  .booking-page__sidebar { order: -1; }
+  .booking-page__datetime { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .booking-page__services { grid-template-columns: 1fr; }
+}

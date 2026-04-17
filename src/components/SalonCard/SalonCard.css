@@ -1,0 +1,47 @@
+.salon-card { display: flex; flex-direction: column; }
+
+.salon-card__thumb {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.salon-card__emoji { font-size: 56px; }
+
+.salon-card__body { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+
+.salon-card__name { font-size: 17px; font-weight: 700; color: var(--ink); }
+
+.salon-card__area { font-size: 13px; color: var(--muted); }
+
+.salon-card__rating { display: flex; align-items: center; gap: 8px; }
+
+.salon-card__reviews { font-size: 13px; color: var(--muted); }
+
+.salon-card__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.salon-card__tag {
+  background: var(--subtle);
+  color: var(--muted);
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.salon-card__wait { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+
+.wait-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.wait-dot--low { background: var(--green); }
+.wait-dot--mid { background: var(--gold); }
+.wait-dot--high { background: var(--rose); }
+
+.salon-card__actions { display: flex; gap: 8px; margin-top: 4px; }
+.salon-card__actions .btn { flex: 1; }
